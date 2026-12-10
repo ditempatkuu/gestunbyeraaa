@@ -113,7 +113,20 @@
             0%, 100% { transform: scale(1) rotate(0deg); opacity: 1; }
             50% { transform: scale(1.15) rotate(8deg); opacity: 0.85; }
         }
-                /* ===== BINTANG & HATI MELAYANG ===== */
+                        /* ===== TICKER INFO PROMO ===== */
+        .ticker { position:relative; z-index:41; display:flex; align-items:center; gap:10px; width:100%; padding:7px 12px; background:#fff; color:#1E3D59; text-decoration:none; font:600 12px Poppins,sans-serif; border-bottom:2px dashed #6C8EB5; box-shadow:0 6px 16px rgba(30,61,89,.18); }
+        @media (min-width:640px) { .ticker { font-size:14px; } }
+        .tk-ic { flex:none; width:24px; height:24px; border-radius:50%; background:#25D366; color:#fff; display:flex; align-items:center; justify-content:center; }
+        .tk-view { flex:1; min-width:0; overflow:hidden; -webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent); mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent); }
+        .tk-track { display:flex; width:max-content; animation:tkMove 28s linear infinite; }
+        .ticker:hover .tk-track, .ticker:focus-visible .tk-track { animation-play-state:paused; }
+        .tk-grp { display:flex; align-items:center; flex:none; }
+        .tk-item { white-space:nowrap; }
+        .tk-star { flex:none; width:12px; height:12px; margin:0 18px; color:#F29BB2; }
+        @keyframes tkMove { to { transform:translateX(-50%); } }
+        @media (prefers-reduced-motion:reduce) { .tk-track { animation:none; } }
+        html.dark .ticker { background:#172a3d; color:#e6f0f8; }
+        /* ===== BINTANG & HATI MELAYANG ===== */
         #floaties { position:fixed; inset:0; z-index:30; pointer-events:none; overflow:hidden; }
         #floaties span { position:absolute; display:block; opacity:.85; filter:drop-shadow(0 2px 3px rgba(30,61,89,.25)); }
         #floaties svg { width:100%; height:100%; display:block; }
@@ -294,9 +307,9 @@
 
     <!-- ==================== 1. HEADER / NAVBAR DENIM ==================== -->
     <!-- INFO CHANNEL WHATSAPP (ATAS) -->
-    <a href="https://whatsapp.com/channel/0029Vb7vB3S7NoZylcqmWI00" target="_blank" rel="noopener noreferrer" class="relative z-40 mx-3 sm:mx-auto max-w-5xl mt-3 flex items-center justify-center gap-2 rounded-full bg-white text-navyEra border-2 border-dashed border-denimBase px-4 py-2 text-xs sm:text-sm font-semibold float-shadow hover:-translate-y-0.5 transition-transform">
-        <span class="w-6 h-6 shrink-0 rounded-full bg-[#25D366] text-white flex items-center justify-center"><svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M3 10v4h3l5 4V6L6 10H3zm13.5 2A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg></span>
-        <span>Info promo &amp; jam operasional terbaru ada di Channel WhatsApp kami</span>
+    <a href="https://whatsapp.com/channel/0029Vb7vB3S7NoZylcqmWI00" target="_blank" rel="noopener noreferrer" class="ticker" aria-label="Info promo dan jam operasional terbaru ada di Channel WhatsApp, ketuk untuk mengikuti">
+        <span class="tk-ic"><svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M3 10v4h3l5 4V6L6 10H3zm13.5 2A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg></span>
+        <span class="tk-view"><span class="tk-track"><span class="tk-grp"><span class="tk-item">Info promo &amp; jam operasional terbaru ada di Channel WhatsApp kami, ikuti sekarang</span><svg class="tk-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L14.8 9.2L23 12L14.8 14.8L12 23L9.2 14.8L1 12L9.2 9.2L12 1Z"/></svg><span class="tk-item">Info promo &amp; jam operasional terbaru ada di Channel WhatsApp kami, ikuti sekarang</span><svg class="tk-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L14.8 9.2L23 12L14.8 14.8L12 23L9.2 14.8L1 12L9.2 9.2L12 1Z"/></svg><span class="tk-item">Info promo &amp; jam operasional terbaru ada di Channel WhatsApp kami, ikuti sekarang</span><svg class="tk-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L14.8 9.2L23 12L14.8 14.8L12 23L9.2 14.8L1 12L9.2 9.2L12 1Z"/></svg></span><span class="tk-grp" aria-hidden="true"><span class="tk-item">Info promo &amp; jam operasional terbaru ada di Channel WhatsApp kami, ikuti sekarang</span><svg class="tk-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L14.8 9.2L23 12L14.8 14.8L12 23L9.2 14.8L1 12L9.2 9.2L12 1Z"/></svg><span class="tk-item">Info promo &amp; jam operasional terbaru ada di Channel WhatsApp kami, ikuti sekarang</span><svg class="tk-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L14.8 9.2L23 12L14.8 14.8L12 23L9.2 14.8L1 12L9.2 9.2L12 1Z"/></svg><span class="tk-item">Info promo &amp; jam operasional terbaru ada di Channel WhatsApp kami, ikuti sekarang</span><svg class="tk-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L14.8 9.2L23 12L14.8 14.8L12 23L9.2 14.8L1 12L9.2 9.2L12 1Z"/></svg></span></span></span>
     </a>
 
     <header class="sticky top-3 z-40 mx-3 sm:mx-auto max-w-5xl mt-3 rounded-[26px] denim-texture denim-box-stitch float-shadow">
@@ -460,7 +473,7 @@
         </section>
 
         <!-- 4. BAGIAN BAWAH: WADAH DENIM + HALAMAN NOTEBOOK SPIRAL & PLATFORM -->
-        <section id="layanan" class="float-tilt lg:sticky lg:top-28 mb-8">
+        <section id="layanan" class="float-tilt mb-8">
             <div class="text-center mb-3">
                 <span class="inline-block px-3.5 py-1 rounded-full bg-white/90 border border-blue-200 text-navyEra font-bold text-xs uppercase tracking-wider shadow-2xs">
                     Platform Pencairan Didukung
